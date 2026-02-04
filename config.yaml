@@ -1,0 +1,10 @@
+model: "speaches-ai/Kokoro-82M-v1.0-ONNX-fp16"
+default_voice: "af_heart"
+languages:
+  fr:
+    voice: "siwis"
+    model: "speaches-ai/piper-fr_FR-siwis-medium"
+  en:
+    voice: "af_heart"
+  es:
+    voice: "ef_dora"
