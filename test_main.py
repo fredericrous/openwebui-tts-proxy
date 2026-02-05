@@ -39,6 +39,12 @@ async def test_health(client):
     assert r.json()["status"] == "ok"
 
 
+@pytest.mark.anyio
+async def test_health_head(client):
+    r = await client.head("/health")
+    assert r.status_code == 200
+
+
 # ── Language detection routing ────────────────────────────────────────────────
 
 

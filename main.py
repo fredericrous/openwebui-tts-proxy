@@ -55,7 +55,7 @@ def pick_voice_and_model(text: str) -> tuple[str, str]:
     return voice, model
 
 
-@app.get("/health")
+@app.api_route("/health", methods=["GET", "HEAD"])
 async def health():
     return {"status": "ok"}
 
